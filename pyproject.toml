@@ -1,0 +1,18 @@
+[project]
+name = "arena-breakout-infinite-tool"
+version = "0.3.0"
+description = "Sample preset printer for Arena Breakout Infinite"
+requires-python = ">=3.9"
+dependencies = []
+
+[project.scripts]
+arena-breakout-infinite-tool = "arena_breakout_infinite_tool.cli:main"
+
+[build-system]
+requires = ["setuptools>=68"]
+build-backend = "setuptools.build_meta"
+
+[tool.setuptools.packages.find]
+where = ["src"]
+# 95sc-06f6
+# tf5yb2
